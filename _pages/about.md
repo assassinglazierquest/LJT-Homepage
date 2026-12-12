@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate in the [NLP Group](https://nlp.cse.hkust.edu.hk/) at the Hong Kong University of Science and Technology (HKUST), where I am supervised by Professor Junxian He. I work on natural language processing and machine learning, with research interests in LLM reasoning and reinforcement learning, hallucination in vision-language models (VLM), and LLM truthfulness and interpretability.
+I am a first-year Ph.D. candidate in the NLP Group at the Hong Kong University of Science and Technology (HKUST), where I am supervised by Professor Junxian He. I work on natural language processing and machine learning, with research interests in LLM reasoning and reinforcement learning, hallucination in vision-language models (VLM), and LLM truthfulness and interpretability.
 
 Previously, I graduated with a B.Eng. from Shanghai Jiao Tong University (SJTU) in June 2024.
 
